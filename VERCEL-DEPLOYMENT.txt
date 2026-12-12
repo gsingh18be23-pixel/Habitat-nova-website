@@ -1,0 +1,9 @@
+HABITAT NOVA — VERCEL STATIC DEPLOYMENT
+
+1. Keep index.html and style.css in the same folder.
+2. Make sure index.html is in the deployed root directory.
+3. In Vercel, choose Framework Preset: Other.
+4. Leave Build Command blank. Set Output Directory to . (or leave it blank for static deployment).
+5. Redeploy after pushing the corrected index.html.
+
+The HTML now includes: <link rel="stylesheet" href="./style.css">
